@@ -1,7 +1,7 @@
 {
- "versao": "3.3.0",
- "resumo": "O primeiro vídeo sai muito mais rápido, sem paradas, e com cara de vídeo de estúdio, não de slide. A checagem mostra todos os problemas de uma vez, o vídeo completo sai uma vez só, e os vídeos de negócio mostram gente, lugar e produto de verdade. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip",
- "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.0/FluxoViral-v3.3.0.zip",
- "sha256": "f20f9bb48d87e4cfd5de75820c69ef4ae09a2b1e1f7faec39a933b4f408d56c1",
- "tamanho": 100622122
+ "versao": "3.3.1",
+ "resumo": "Conserto da atualização: as correções que você ensinou no \"igual a esse vídeo\" agora passam para a versão nova. Antes de atualizar, a IA guarda uma cópia delas, e a versão nova as devolve no primeiro pedido. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
+ "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.1/FluxoViral-v3.3.1.zip",
+ "sha256": "57538c21e49470dda57f0953183d6a3ec1361b70006b2c928f74ed419de14a51",
+ "tamanho": 100622998
 }
