@@ -1,7 +1,7 @@
 {
- "versao": "3.3.1",
- "resumo": "Conserto da atualização: as correções que você ensinou no \"igual a esse vídeo\" agora passam para a versão nova. Antes de atualizar, a IA guarda uma cópia delas, e a versão nova as devolve no primeiro pedido. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
- "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.1/FluxoViral-v3.3.1.zip",
- "sha256": "57538c21e49470dda57f0953183d6a3ec1361b70006b2c928f74ed419de14a51",
- "tamanho": 100622998
+ "versao": "3.3.2",
+ "resumo": "Ganchos e retenção mais fortes: o kit agora testa se o tema interessa a qualquer pessoa, pede gancho com tensão, mostra a melhor parte nos primeiros 10 segundos e dá um motivo para salvar e mandar o vídeo. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
+ "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.2/FluxoViral-v3.3.2.zip",
+ "sha256": "5cd57ef94fa12979acaf0b1065d84ccb7b59186c04c19456a479a351e5e087d5",
+ "tamanho": 100626337
 }
