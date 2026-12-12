@@ -1,7 +1,7 @@
 {
- "versao": "3.3.2",
- "resumo": "Ganchos e retenção mais fortes: o kit agora testa se o tema interessa a qualquer pessoa, pede gancho com tensão, mostra a melhor parte nos primeiros 10 segundos e dá um motivo para salvar e mandar o vídeo. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
- "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.2/FluxoViral-v3.3.2.zip",
- "sha256": "5cd57ef94fa12979acaf0b1065d84ccb7b59186c04c19456a479a351e5e087d5",
- "tamanho": 100626337
+ "versao": "3.3.3",
+ "resumo": "Conserto do vídeo que ficava horas \"renderizando\" e nunca terminava: em alguns computadores, principalmente no Antigravity (Gemini), o render parava perto dos 9 minutos e começava do zero. Agora ele vai até o fim. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
+ "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.3/FluxoViral-v3.3.3.zip",
+ "sha256": "e962a168e159e062e829d7da1447c883e8c3fed0bb3b3d93cb181cdf229ee848",
+ "tamanho": 100627996
 }
