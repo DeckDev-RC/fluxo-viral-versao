@@ -1,7 +1,7 @@
 {
- "versao": "3.3.4",
- "resumo": "Dois pedidos novos: \"limpa meus vídeos\" apaga só os rascunhos dos vídeos prontos e devolve espaço no computador, e \"guarda o meu padrão\" aprende o jeito dos seus vídeos preferidos e faz os próximos iguais no estilo. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
- "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.4/FluxoViral-v3.3.4.zip",
- "sha256": "706b07104a035acc0104e66842cc83f24aa240cc789d7ca244380d6fea5404f4",
- "tamanho": 100645079
+ "versao": "3.3.5",
+ "resumo": "Vídeos com menos cara de modelo: cada cena ganha uma montagem diferente, e o kit confere isso antes de gravar. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
+ "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.5/FluxoViral-v3.3.5.zip",
+ "sha256": "6fb6554e407dd9802fa133d4f831393209b02264c876dbd3937214ddd1ce99e0",
+ "tamanho": 100667234
 }
