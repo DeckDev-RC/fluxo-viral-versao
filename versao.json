@@ -1,7 +1,7 @@
 {
- "versao": "3.3.5",
- "resumo": "Vídeos com menos cara de modelo: cada cena ganha uma montagem diferente, e o kit confere isso antes de gravar. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
- "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.5/FluxoViral-v3.3.5.zip",
- "sha256": "6fb6554e407dd9802fa133d4f831393209b02264c876dbd3937214ddd1ce99e0",
- "tamanho": 100667234
+ "versao": "3.3.6",
+ "resumo": "O kit agora funciona dentro do Muse, a IA da Meta, sem você precisar cobrar nada, e o seu primeiro vídeo deixa de sair sempre com a cara de caderno. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
+ "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.6/FluxoViral-v3.3.6.zip",
+ "sha256": "8e816273215206e503295242732b8d69e73e703994530132ebfb8b12de6df85d",
+ "tamanho": 100675883
 }
