@@ -1,7 +1,7 @@
 {
- "versao": "3.4.0",
- "resumo": "O kit agora gasta bem menos do seu plano em cada vídeo novo, e todo vídeo nasce do zero: as cenas são criadas para o seu assunto, sem modelo pronto, com mais movimento e mais vídeo de verdade. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
- "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.4.0/FluxoViral-v3.4.0.zip",
- "sha256": "c1454c852006d2a777ce3d6b5ac14c0991878b69749e82d36b2a44754c890390",
- "tamanho": 100717909
+ "versao": "3.4.1",
+ "resumo": "Dentro do Muse, o vídeo agora tem cena filmada de verdade em tela cheia, e o kit ganhou um app com botão para pedir os vídeos. Em qualquer IA, a tela fica mais limpa. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
+ "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.4.1/FluxoViral-v3.4.1.zip",
+ "sha256": "43e8a840243c0aaabfaafaa726390b257edcb20af26646921eaba397d7d60cd8",
+ "tamanho": 100773290
 }
