@@ -1,7 +1,7 @@
 {
- "versao": "3.4.1",
- "resumo": "Dentro do Muse, o vídeo agora tem cena filmada de verdade em tela cheia, e o kit ganhou um app com botão para pedir os vídeos. Em qualquer IA, a tela fica mais limpa. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
- "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.4.1/FluxoViral-v3.4.1.zip",
- "sha256": "43e8a840243c0aaabfaafaa726390b257edcb20af26646921eaba397d7d60cd8",
- "tamanho": 100773290
+ "versao": "3.4.2",
+ "resumo": "Correção para quem já tinha no computador uma versão um pouco mais antiga do Python, o programa que roda o kit: pedir \"quero igual a esse vídeo\" volta a funcionar. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
+ "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.4.2/FluxoViral-v3.4.2.zip",
+ "sha256": "3f542ec7618a260bb3e93e8e1e287f4af2fdbc622c13c1ba2ccf44eae73b43c5",
+ "tamanho": 100773514
 }
