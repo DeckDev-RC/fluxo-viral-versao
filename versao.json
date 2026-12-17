@@ -1,7 +1,7 @@
 {
- "versao": "3.3.6",
- "resumo": "O kit agora funciona dentro do Muse, a IA da Meta, sem você precisar cobrar nada, e o seu primeiro vídeo deixa de sair sempre com a cara de caderno. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
- "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.3.6/FluxoViral-v3.3.6.zip",
- "sha256": "8e816273215206e503295242732b8d69e73e703994530132ebfb8b12de6df85d",
- "tamanho": 100675883
+ "versao": "3.4.0",
+ "resumo": "O kit agora gasta bem menos do seu plano em cada vídeo novo, e todo vídeo nasce do zero: as cenas são criadas para o seu assunto, sem modelo pronto, com mais movimento e mais vídeo de verdade. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
+ "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.4.0/FluxoViral-v3.4.0.zip",
+ "sha256": "c1454c852006d2a777ce3d6b5ac14c0991878b69749e82d36b2a44754c890390",
+ "tamanho": 100717909
 }
