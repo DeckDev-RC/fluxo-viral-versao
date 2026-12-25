@@ -1,7 +1,7 @@
 {
- "versao": "3.4.4",
- "resumo": "O reel de notícia ficou com cara de vídeo de editor: objetos em 3D, vídeos de verdade, mapa bonito com o lugar marcado e print com a frase grifada. E, no nosso teste, o mesmo vídeo gastou menos do plano do que na versão anterior. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
- "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.4.4/FluxoViral-v3.4.4.zip",
- "sha256": "63be87c7526cb968bf6f4ab93c1a779025757f9eeb8194c858a4e4d6e09e2e1a",
- "tamanho": 100827196
+ "versao": "3.4.5",
+ "resumo": "No Muse, o app do Fluxo Viral mostra a porcentagem de cada etapa do seu vídeo, avisa quando ele para no meio e tem um botão para continuar de onde estava. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
+ "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.4.5/FluxoViral-v3.4.5.zip",
+ "sha256": "678302ba7f1321d9f3fd2778c6d67d9348f1804eaf584fe815840563f012f01d",
+ "tamanho": 100835518
 }
