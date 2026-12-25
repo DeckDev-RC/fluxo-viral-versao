@@ -1,7 +1,7 @@
 {
- "versao": "3.4.5",
- "resumo": "No Muse, o app do Fluxo Viral mostra a porcentagem de cada etapa do seu vídeo, avisa quando ele para no meio e tem um botão para continuar de onde estava. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
- "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.4.5/FluxoViral-v3.4.5.zip",
- "sha256": "678302ba7f1321d9f3fd2778c6d67d9348f1804eaf584fe815840563f012f01d",
- "tamanho": 100835518
+ "versao": "3.4.6",
+ "resumo": "Com internet lenta, a instalação não para mais no meio: o kit continua sozinho de onde estava. E, se o vídeo parar na hora de juntar a narração, a IA agora tem o conserto escrito. Para atualizar, abra a pasta do kit e cole aqui: Atualize o meu Fluxo Viral com este link, sem mexer nas minhas configurações e nos meus vídeos: https://github.com/DeckDev-RC/fluxo-viral-versao/releases/latest/download/FluxoViral.zip Antes de atualizar, se existir a pasta kit/aprendizados, copie ela inteira para config/aprendizados-antes.",
+ "url": "https://github.com/DeckDev-RC/fluxo-viral-versao/releases/download/v3.4.6/FluxoViral-v3.4.6.zip",
+ "sha256": "70e62f8e4175db47e59fcc2b18c6e4ddeb1d786b4393e1b85f95498d135bbc41",
+ "tamanho": 100836753
 }
